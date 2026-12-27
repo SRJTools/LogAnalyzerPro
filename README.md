@@ -17,7 +17,7 @@
 
 <br>
 
-<a href="../../releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-2ea44f?style=for-the-badge" height="42" alt="Download for Windows"></a>
+<a href="../../releases/latest"><kbd><br>&nbsp;&nbsp;&nbsp;<b>Download for Windows</b>&nbsp;&nbsp;&nbsp;<br><br></kbd></a>
 
 <br><br>
 
