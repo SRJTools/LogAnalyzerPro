@@ -2,7 +2,7 @@
 
 # Log Analyzer Pro
 
-### Fast, offline log analysis for web servers & WAFs — built for DFIR, SOC and Blue Teams
+### Fast, offline log analysis for web servers and WAFs, built for DFIR, SOC and Blue Teams
 
 **Apache · Nginx · IIS · FortiWeb · Cloudflare · AWS WAF · Azure WAF · ModSecurity · Imperva · F5 · any CSV**
 
@@ -12,13 +12,13 @@ Windows 10/11 (x64) · Native C++/Qt · Fully offline, no telemetry
 
 <a href="../../releases/latest"><kbd><br>&nbsp;&nbsp;&nbsp;<b>Download for Windows</b>&nbsp;&nbsp;&nbsp;<br><br></kbd></a>
 
-<br><br>
+<br>
 
 [Features](#features) · [Screenshots](#screenshots) · [Supported formats](#supported-formats) · [Install](#install) · [GeoIP](#geoip-optional-free)
 
 <br>
 
-<img src="docs/screenshots/dashboard.png" alt="Log Analyzer Pro dashboard" width="900">
+<img src="docs/screenshots/alerts.png" alt="Alerts panel with the matching request selected in the log grid" width="900">
 
 </div>
 
@@ -43,11 +43,11 @@ You've got a web server that may have been hit, a few gigabytes of access logs, 
 <table>
   <tr>
     <td width="50%"><b>Log grid</b><br><img src="docs/screenshots/grid.png" alt="Log grid"></td>
-    <td width="50%"><b>Alerts → the exact request</b><br><img src="docs/screenshots/alerts.png" alt="Alerts"></td>
+    <td width="50%"><b>Dashboard</b><br><img src="docs/screenshots/dashboard.png" alt="Dashboard"></td>
   </tr>
   <tr>
     <td width="50%"><b>Charts</b><br><img src="docs/screenshots/charts.png" alt="Charts"></td>
-    <td width="50%"><b>Dark mode</b><br><img src="docs/screenshots/dark.png" alt="Dark mode"></td>
+    <td width="50%"><b>Dark and light themes</b><br><img src="docs/screenshots/dark.png" alt="Dark and light themes"></td>
   </tr>
 </table>
 
@@ -79,7 +79,7 @@ You've got a web server that may have been hit, a few gigabytes of access logs, 
 - **Remote logs** over HTTP/HTTPS, and *Open With Format…* for files that aren't auto-detected.
 - **Real-time monitoring** that tails an active log and handles rotation.
 - **Export** exactly what you see to CSV, JSON, HTML or PDF. CSV export is protected against formula injection.
-- Polished **light & dark** themes.
+- **Light and dark** themes.
 
 ---
 
@@ -102,11 +102,11 @@ You've got a web server that may have been hit, a few gigabytes of access logs, 
 3. Launch **Log Analyzer Pro**, then go to **File → Add Access Log…**.
 
 > [!NOTE]
-> **"Windows protected your PC"?** The installer isn't code-signed yet, so SmartScreen warns about an unknown publisher. Click **More info → Run anyway**.
-> You can verify your download against the `.sha256` file published with each release:
+> **"Windows protected your PC"?** The installer isn't code-signed yet, so SmartScreen warns about an unknown publisher. First check your download against the `.sha256` file published with each release:
 > ```
 > certutil -hashfile LogAnalyzerPro-1.2.0-win64-setup.exe SHA256
 > ```
+> If the hash matches, click **More info → Run anyway**.
 
 ---
 
@@ -135,6 +135,6 @@ Found a bug or have a log format you'd like supported? [Open an issue](../../iss
 ### If Log Analyzer Pro saved you time during an investigation, please star the repo. It helps other defenders find it.
 
 **Built by [Sohaib JadAllah](https://www.linkedin.com/in/sohaibjadallah)**, DFIR analyst & developer
-Part of **[SRJTools](https://github.com/SRJTools)**, open tools for the defensive security community.
+Part of **[SRJTools](https://github.com/SRJTools)**, tools for the defensive security community.
 
 </div>
