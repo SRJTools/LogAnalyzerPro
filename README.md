@@ -6,14 +6,7 @@
 
 **Apache · Nginx · IIS · FortiWeb · Cloudflare · AWS WAF · Azure WAF · ModSecurity · Imperva · F5 · any CSV**
 
-[![Latest release](https://img.shields.io/github/v/release/SRJTools/LogAnalyzerPro?style=for-the-badge&label=release&color=2ea44f)](../../releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/SRJTools/LogAnalyzerPro/total?style=for-the-badge&color=0a84ff)](../../releases)
-[![Stars](https://img.shields.io/github/stars/SRJTools/LogAnalyzerPro?style=for-the-badge&color=f5c518)](../../stargazers)
-<br>
-![Platform](https://img.shields.io/badge/Windows%2010%2F11-x64-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Offline](https://img.shields.io/badge/100%25-offline-success?style=flat-square)
-![No telemetry](https://img.shields.io/badge/no-telemetry-success?style=flat-square)
-![C++ / Qt](https://img.shields.io/badge/native-C%2B%2B%20%2F%20Qt-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+Windows 10/11 (x64) · Native C++/Qt · Fully offline, no telemetry
 
 <br>
 
