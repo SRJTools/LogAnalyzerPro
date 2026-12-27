@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ Log Analyzer Pro
+# Log Analyzer Pro
 
 ### Fast, offline log analysis for web servers & WAFs — built for DFIR, SOC and Blue Teams
 
@@ -17,11 +17,11 @@
 
 <br>
 
-<a href="../../releases/latest"><img src="https://img.shields.io/badge/⬇%20Download%20for%20Windows-2ea44f?style=for-the-badge" height="42" alt="Download for Windows"></a>
+<a href="../../releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-2ea44f?style=for-the-badge" height="42" alt="Download for Windows"></a>
 
 <br><br>
 
-[Features](#-features) · [Screenshots](#-screenshots) · [Supported formats](#-supported-formats) · [Install](#-install) · [GeoIP](#-geoip-optional-free)
+[Features](#features) · [Screenshots](#screenshots) · [Supported formats](#supported-formats) · [Install](#install) · [GeoIP](#geoip-optional-free)
 
 <br>
 
@@ -31,21 +31,21 @@
 
 ---
 
-## ✨ Why Log Analyzer Pro?
+## Why Log Analyzer Pro?
 
 You've got a web server that may have been hit, a few gigabytes of access logs, and no time to build a SIEM pipeline. Log Analyzer Pro opens them **straight on your workstation** and gets you to the evidence fast.
 
 | | |
 |---|---|
-| ⚡ **Handles millions of lines** | Loads 2M+ lines in parallel on all CPU cores. The window never shows "Not Responding". |
-| 🎯 **From alert to evidence in one click** | Every detection links to the exact request that triggered it and shows which signature matched. |
-| 🔒 **Fully offline** | No cloud, no account, no telemetry. Safe for sensitive incident data. |
-| 🧩 **One tool, many log sources** | Formats are auto-detected per file. You can merge files of different formats into one view. |
-| 📦 **Zero setup** | One installer. Qt, the MSVC runtime and all DLLs are bundled. |
+| **Handles millions of lines** | Loads 2M+ lines in parallel on all CPU cores. The window never shows "Not Responding". |
+| **From alert to evidence in one click** | Every detection links to the exact request that triggered it and shows which signature matched. |
+| **Fully offline** | No cloud, no account, no telemetry. Safe for sensitive incident data. |
+| **One tool, many log sources** | Formats are auto-detected per file. You can merge files of different formats into one view. |
+| **Zero setup** | One installer. Qt, the MSVC runtime and all DLLs are bundled. |
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 <table>
   <tr>
@@ -60,27 +60,27 @@ You've got a web server that may have been hit, a few gigabytes of access logs, 
 
 ---
 
-## 🚀 Features
+## Features
 
-### 🔍 Search & filtering
+### Search & filtering
 - Search by IP (boundary-aware), URL, method, user-agent, referrer, country, status, date range, bots/attacks, or regex.
 - **Per-column filters on any field** with an Excel-style value checklist.
 - Right-click any cell and choose **Filter = this value**. Every source column also gets its own search box.
 - Search and filters run in the background. UI pauses stay under 50 ms even on 2M rows.
 
-### 🛡️ Security detection
+### Security detection
 - Attack flagging for **SQLi, XSS, path traversal, command injection (including Log4Shell)** and scanners.
 - Bot detection and **brute-force correlation**.
 - Requests the WAF blocked are flagged using the WAF's own fields.
 - **Every alert is listed**, even hundreds of thousands of them. You can search, sort, filter by rule or severity, and export to CSV.
 
-### 📊 Statistics & visualization
+### Statistics & visualization
 - Hits, unique visitors and bandwidth.
 - Top URLs, IPs, referrers, countries, browsers and OS.
 - Status code breakdown and traffic over time.
 - **GeoIP** country and city for every IP (IPv4 and IPv6).
 
-### ⚙️ Workflow
+### Workflow
 - Inputs: `.log` / `.txt` / `.gz` / `.csv` / `.json`.
 - Access **and** Error logs. Merge, append, or open each file separately.
 - **Remote logs** over HTTP/HTTPS, and *Open With Format…* for files that aren't auto-detected.
@@ -90,7 +90,7 @@ You've got a web server that may have been hit, a few gigabytes of access logs, 
 
 ---
 
-## 📂 Supported formats
+## Supported formats
 
 | Category | Sources |
 |---|---|
@@ -102,7 +102,7 @@ You've got a web server that may have been hit, a few gigabytes of access logs, 
 
 ---
 
-## 📥 Install
+## Install
 
 1. Download the latest `LogAnalyzerPro-x.y.z-win64-setup.exe` from **[Releases](../../releases/latest)**.
 2. Run the installer. It adds Start-menu and Desktop shortcuts.
@@ -117,7 +117,7 @@ You've got a web server that may have been hit, a few gigabytes of access logs, 
 
 ---
 
-## 🌍 GeoIP (optional, free)
+## GeoIP (optional, free)
 
 1. Download the free GeoLite2-City database: [GeoLite2-City.mmdb.gz](https://cdn.jsdelivr.net/npm/geolite2-city/GeoLite2-City.mmdb.gz). Unzip the `.gz` to get the `.mmdb` file.
 2. In the app, go to **Analysis → Set GeoIP Database…** and pick the file. The app remembers it for next time.
@@ -127,11 +127,11 @@ A **DB-IP Lite** `.mmdb` file works too.
 
 ---
 
-## 📝 Changelog
+## Changelog
 
 See the [Releases](../../releases) page for what's new in each version.
 
-## 🐞 Feedback
+## Feedback
 
 Found a bug or have a log format you'd like supported? [Open an issue](../../issues/new). Sample lines (sanitized) help a lot.
 
@@ -139,7 +139,7 @@ Found a bug or have a log format you'd like supported? [Open an issue](../../iss
 
 <div align="center">
 
-### ⭐ If Log Analyzer Pro saved you time during an investigation, please star the repo. It helps other defenders find it.
+### If Log Analyzer Pro saved you time during an investigation, please star the repo. It helps other defenders find it.
 
 **Built by [Sohaib JadAllah](https://www.linkedin.com/in/sohaibjadallah)**, DFIR analyst & developer
 Part of **[SRJTools](https://github.com/SRJTools)**, open tools for the defensive security community.
